@@ -1,0 +1,84 @@
+.strategy-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 0.78rem;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.chart-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.8rem;
+}
+
+.chart-legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.chart-table-wrap {
+  overflow-x: auto;
+}
+
+.chart-section-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 6px;
+}
+
+.chart-table {
+  border-collapse: collapse;
+  min-width: 360px;
+}
+
+.chart-th {
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.7);
+  font-weight: 600;
+  padding: 5px 8px;
+  text-align: center;
+  font-size: 0.75rem;
+}
+
+.chart-th--corner {
+  text-align: left;
+  font-size: 0.68rem;
+  color: rgba(255,255,255,0.4);
+}
+
+.chart-row-label {
+  background: rgba(255,255,255,0.05);
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+  padding: 4px 8px;
+  white-space: nowrap;
+  font-size: 0.75rem;
+}
+
+.chart-cell {
+  padding: 4px 6px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  border: 1px solid rgba(0,0,0,0.2);
+}
+
+.chart-stand-note {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+  font-style: italic;
+}

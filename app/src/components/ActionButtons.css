@@ -1,0 +1,49 @@
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 100px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.action-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.action-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.action-btn--h { background: #e74c3c; color: #fff; }
+.action-btn--s { background: #27ae60; color: #fff; }
+.action-btn--d { background: #f39c12; color: #fff; }
+.action-btn--p { background: #2980b9; color: #fff; }
+
+/* Result states */
+.action-btn--correct {
+  box-shadow: 0 0 0 4px #2ecc71, 0 0 16px rgba(46, 204, 113, 0.5);
+  transform: scale(1.05);
+}
+
+.action-btn--wrong {
+  box-shadow: 0 0 0 4px #e74c3c;
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+.action-btn--dimmed {
+  opacity: 0.35;
+}
